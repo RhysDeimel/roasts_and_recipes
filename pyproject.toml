@@ -10,7 +10,7 @@ dynamic = ["readme"]
 version = "0.0.0"
 dependencies = [
     "mkdocs==1.6.1",
-    "mkdocs-material==9.7.7",
+    "mkdocs-material==9.8.0",
 ]
 authors = [
     {name = "Rhys Deimel", email = "deimelr@hotmail.com"},
